@@ -37,12 +37,13 @@
     });
   });
 
-  var m = /\/meetings\/(meeting-\d+)\//.exec(location.pathname + (/\/$/.test(location.pathname) ? '' : '/'));
-  var folder = m ? m[1] : 'deck';
+  // Meeting decks live in meetings/meeting-N/, event decks in events/<YYYY-MM-DD-name>/.
+  var m = /\/(meetings\/(meeting-\d+)|events\/([\w-]+))\//.exec(location.pathname + (/\/$/.test(location.pathname) ? '' : '/'));
+  var folder = m ? m[2] || m[3] : 'deck';
   stage.setAttribute('data-deck', 'explorai-' + folder);
   stage.setAttribute('data-ledger', document.title);
   // A deck opened locally gives the phone the published copy instead.
-  stage.setAttribute('data-live-url', 'https://pcolee.github.io/explorAI/meetings/' + folder + '/');
+  stage.setAttribute('data-live-url', 'https://pcolee.github.io/explorAI/' + (m ? m[1] : 'meetings/deck') + '/');
 
   var css = [
     ':root{--rcc-surface:#FFFBF5;--rcc-on-surface:#3A4433;--rcc-on-surface-variant:#5E6857;--rcc-outline-variant:#DCE6C0;--rcc-outline:#9CB57B;',
