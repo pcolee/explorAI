@@ -89,8 +89,9 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .past .shot{width:100%;height:300px;object-fit:cover;border-radius:18px;margin-bottom:8px}
 .past h3{font-size:38px}
 .past .card p{font-size:26px}
-.past .aiu{justify-content:center;background:var(--pinkwash)}
-.past .aiu img{width:100%;margin-top:20px;background:var(--cream);border-radius:20px;padding:18px 22px}
+.past .card.pink{background:var(--pinkwash)}
+.past .card.pink .shot{object-position:50% 20%}
+.past .card.pink .chip{background:var(--card)}
 .past .card:nth-child(2){animation-delay:.08s}.past .card:nth-child(3){animation-delay:.16s}
 /* join */
 #join .wrap{display:flex;align-items:center;gap:72px;flex:1}
@@ -173,11 +174,11 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 </section>
 
 <section id="projects" class="cozy">
-<div class="head"><p class="eyebrow">Past semesters</p><h2>Beyond our weekly meetings.</h2></div>
+<div class="head"><p class="eyebrow">Past semesters</p><h2>Beyond our weekly meetings.</h2><p class="lead ink">We build projects, go to conventions, host guest speakers, and get real results with AI tools.</p></div>
 <div class="past">
-<div class="card pink aiu"><span class="chip">Mar 2, 2026 · Conference</span><h3>IEDRC AI University</h3><p>We presented ExplorAI: how we built RCC’s first AI club from scratch, from branding to outreach.</p><img src="img/explorai-logo.png" alt="ExplorAI logo"></div>
-<div class="card"><img class="shot" src="img/medassistai.jpg" alt="MedAssistAi group project title slide"><span class="chip g">Member project</span><h3>MedAssistAi</h3><p>An AI group project for medication help, built and presented by members.</p></div>
-<div class="card"><img class="shot" src="img/study-app.jpg" alt="AI study app: flashcards, practice exams, audio-to-notes"><span class="chip g">Dec 2025 · Member project</span><h3>AI study app</h3><p>Flashcards, practice exams, and audio-to-notes from your own files.</p></div>
+<div class="card pink"><img class="shot" src="img/ai-university.jpg" alt="Two ExplorAI officers presenting at IEDRC AI University"><span class="chip">Mar 2, 2026 · Convention</span><h3>IEDRC AI University</h3><p>Our officers taught professors and instructors how to use AI as a study assistant for their lessons and students.</p></div>
+<div class="card"><img class="shot" src="img/study-app.jpg" alt="Cheeky AI features: flashcards, practice exams, audio-to-notes"><span class="chip g">Member project</span><h3>Cheeky AI</h3><p>A sassy chatbot study assistant: flashcards, practice exams, and audio-to-notes from your files.</p></div>
+<div class="card"><img class="shot" src="img/medassistai.jpg" alt="MedAssist.ai group project title slide"><span class="chip g">Member project</span><h3>MedAssist.ai</h3><p>A healthcare chatbot that can prescribe medicine, with a working healthcare dashboard.</p></div>
 </div>
 </section>
 
