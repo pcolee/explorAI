@@ -6,7 +6,7 @@ Shared handoff log for anyone (human or agent) working in this repo. Newest entr
 
 Remove a line once it is answered and note the answer in that day's entry.
 
-- Is Wed 2 to 3 pm in CIS A-204 the standing meeting time for the rest of Fall 2026?
+- Is Wed 2 to 3 pm in the SOC Room, BLCIS A-204 (room per Cole, 2026-11-30) also the meeting time for Spring 2027?
 - Sam's Fall 2026 plan ([rcc-explorai](https://github.com/Sam-T-G/rcc-explorai), session cards in `semesters/2026-fall/sessions/`) has each meeting start with a written prediction and end with one sentence for `rules.md`. Should decks in this repo include those steps?
 
 <!-- newest entry below: add "## YYYY-MM-DD · Name (via Claude Code)" here and end it with a blank line -->
@@ -20,7 +20,7 @@ Remove a line once it is answered and note the answer in that day's entry.
 - Intro deck, from Cole's photos and logo (2026-11-30): `img/explorai-logo.png` is the logo with its white background cut out (the mascot's face stays white; it sits on a cream card because its light green "CREATE." vanishes on green). Cover shows the logo and "RCC's first AI-focused student community, open to all experience levels"; slide 2 is Learn. / Create. / Develop. (the cover line is from the AI University slide in Cole's photo); Cole cut a "50+ members in our first few weeks" line as not true, so keep member counts out unless Cole gives one; slide 6 is "Past semesters": IEDRC AI University (presented 2026-03-02, date from the photo's menu bar), MedAssistAi (member group project), and an AI study app (flashcards, practice exams, audio-to-notes; Dec 2025, date from the room monitor). Only crops of the projected screens are committed; the original photos in `images/` show members' faces and stay untracked.
 - `meetings/shared/explorai-presenter.js`: decks under `events/<name>/` get their own deck id and live URL for the phone remote; meeting decks unchanged (checked on Meeting 8: `explorai-meeting-8`, 10 notes). `scripts/check.sh` only scans `meetings/`, so it does not check event decks.
 
-**Decided:** Cole asked for the folder; no event subfolders yet.
+**Decided:** Cole asked for the folder; no event subfolders yet. Cole: the meeting room is the SOC Room, BLCIS A-204 (older decks say "CIS A-204"), and the room goes wherever a deck gives the time; the intro deck now says it on slides 2 and 7 and in n2 and n7. Cole cut "50+ members in our first few weeks" as not true.
 
 **Issues:** The intro deck has no sign-in slide: the standing rule (sign-in after the cover and on the last slide) is for meetings, and visitors would fill the meeting attendance form; Cole to decide. Discord invite `NGS8BuwnF` expires 2026-12-17 evening Pacific.
 
