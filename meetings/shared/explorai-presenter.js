@@ -57,7 +57,11 @@
     '.pv__notes .do,.rv__notes .do,.rs__notes .do{color:#5E6857;font-style:italic}',
     ".pv__notes .do span,.rv__notes .do span,.rs__notes .do span{font:700 .7em 'DM Sans',sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#A8487A;margin-right:.6em}",
     ".pv__notes .copy,.rv__notes .copy,.rs__notes .copy{white-space:pre-wrap;font:500 .8em/1.45 'DM Mono',ui-monospace,monospace;background:#F4F7E6;border-radius:10px;padding:10px 12px;margin:0 0 12px}",
-    '.pv__notes .time,.rv__notes .time{font:500 .75em var(--rcc-font-code);color:#A8487A;margin:0 0 8px}'
+    '.pv__notes .time,.rv__notes .time{font:500 .75em var(--rcc-font-code);color:#A8487A;margin:0 0 8px}',
+    // The Now slide fills the column width, so in a short window it leaves the script a sliver.
+    // Cap it at half the window height and give the notes the rest.
+    '.pv__now .pv__slot{max-width:calc(50vh * 16 / 9)}',
+    '.pv__now .pv__notes{flex:1 1 auto;min-height:0}'
   ].join('\n');
   var style = document.createElement('style'); style.textContent = css; document.head.appendChild(style);
 
