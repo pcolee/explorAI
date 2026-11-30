@@ -37,7 +37,7 @@
     });
   });
 
-  // Meeting decks live in meetings/meeting-N/, event decks in events/<YYYY-MM-DD-name>/.
+  // Meeting decks live in meetings/meeting-N/, event decks in events/<short-name>/.
   var m = /\/(meetings\/(meeting-\d+)|events\/([\w-]+))\//.exec(location.pathname + (/\/$/.test(location.pathname) ? '' : '/'));
   var folder = m ? m[2] || m[3] : 'deck';
   stage.setAttribute('data-deck', 'explorai-' + folder);
