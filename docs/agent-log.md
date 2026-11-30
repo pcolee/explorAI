@@ -16,10 +16,14 @@ Remove a line once it is answered and note the answer in that day's entry.
 - `events/README.md` (`29973bd`): new `events/` folder for non-meeting events, one subfolder per event named `YYYY-MM-DD-short-name`; repeats the public-repo rule.
 - `CLAUDE.md` (`29973bd`): one Layout line pointing to `events/`.
 - `events/2026-11-30-cyber-open-house/README.md`: first event folder (date, place, registration link decoded from the flyer, volunteer instructions, pointer to the Meeting 8 Shares slide).
+- `events/2026-11-30-cyber-open-house/index.html` + `notes.html`: a 5-minute "introducing ExplorAI" deck on Meeting 8's look, 7 slides, 7 notes, no presses. Timeline (Cole): 0:00 cover, 0:20 who we are (Learn, Build, Talk; Wed 2–3 PM, CIS A-204), 1:00 Sam's AI segment (title "Everyday users vs. engineers" and a 3-row comparison table marked "Sam to fill"), 2:00 the semester's seven meetings, 2:45 how we run our clubs with AI (decks built with Claude Code, two officers' agents sharing the repo, the phone remote, the same kit in the GDG and ACM decks), 3:30 projects and hackathons (four dashed "To fill" cards), 4:00 plans and how to join (Instagram and Discord QRs reused from Meeting 8, decoded in Chrome: `https://www.instagram.com/explorai.rcc`, `https://discord.gg/NGS8BuwnF`; Spring 2027 plans "To fill"). Notes key `oh26-cur`. Checked in Chrome: walked forward and back with arrow keys, every slide 96px+ from the edges, no console errors, notes show 7 cards.
+- `meetings/shared/explorai-presenter.js`: decks under `events/<name>/` get their own deck id and live URL for the phone remote; meeting decks unchanged (checked on Meeting 8: `explorai-meeting-8`, 10 notes). `scripts/check.sh` only scans `meetings/`, so it does not check event decks.
 
 **Decided:** Cole asked for the folder; no event subfolders yet.
 
-**Next:** Optionally move the untracked Cybersecurity Open House flyer (`meetings/meeting-8/cyber open house 11-30-2026.png`) into `events/2026-11-30-cyber-open-house/`; Cole to say.
+**Issues:** The intro deck has no sign-in slide: the standing rule (sign-in after the cover and on the last slide) is for meetings, and visitors would fill the meeting attendance form; Cole to decide. Discord invite `NGS8BuwnF` expires 2026-12-17 evening Pacific.
+
+**Next:** Sam fills slide 3 (table and n3). Cole fills slide 6 (projects and hackathons) and the Spring 2027 card on slide 7. Optionally move the untracked Cybersecurity Open House flyer (`meetings/meeting-8/cyber open house 11-30-2026.png`) into `events/2026-11-30-cyber-open-house/`; Cole to say.
 
 ## 2026-11-18 · Cole (via Claude Code)
 
