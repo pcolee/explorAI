@@ -98,6 +98,19 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .stack .card{flex:1}
 .past .shot{width:300px;height:190px;object-fit:cover;border-radius:18px;flex:none}
 .stack .card:nth-child(1){animation-delay:.08s}.stack .card:nth-child(2){animation-delay:.16s}
+/* hackathons: three builds across, a photo each (Gus has a drawing until there is a photo) */
+.hack{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.hack .card{gap:12px;padding:22px 26px 28px}
+.hack .card.pink{background:var(--pinkwash)}
+.hack .card.pink .chip{background:var(--accent);color:var(--card)}
+.hack .shot{width:100%;height:240px;object-fit:cover;border-radius:18px;margin-bottom:6px}
+.hack .shot.ph{display:flex;align-items:center;justify-content:center;background:var(--mint)}
+.hack .shot.ph svg{width:200px;height:200px}
+.hack h3{font-size:40px}
+.hack .card p{font-size:25px;line-height:1.38}
+.hack .card p.ai{font-size:23px;color:var(--body)}
+.hack .ai b{color:var(--accent)}
+.hack .card:nth-child(2){animation-delay:.08s}.hack .card:nth-child(3){animation-delay:.16s}
 /* spring: three plans across */
 #stage>section#spring{justify-content:center;gap:56px}
 .next3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
@@ -195,6 +208,15 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 <div class="card"><img class="shot" src="img/study-app.jpg" alt="Cheeky AI features: flashcards, practice exams, audio-to-notes"><div><span class="chip g">Member project</span><h3>Cheeky AI</h3><p>A sassy chatbot study assistant: flashcards, practice exams, and audio-to-notes from your files.</p></div></div>
 <div class="card"><img class="shot" src="img/medassistai.jpg" alt="MedAssist.ai group project title slide"><div><span class="chip g">Member project</span><h3>MedAssist.ai</h3><p>A healthcare chatbot that can prescribe medicine, with a working healthcare dashboard.</p></div></div>
 </div>
+</div>
+</section>
+
+<section id="hackathons" class="cozy">
+<div class="head"><p class="eyebrow">Hackathons</p><h2>What our campus tech clubs built.</h2></div>
+<div class="hack">
+<div class="card pink"><img class="shot" src="img/mira.jpg" alt="Mira, a cardboard companion robot with an LCD face" style="object-position:50% 20%"><span class="chip">1st Place · Citrus Hack 2026</span><h3>Mira</h3><p>A companion robot for people with dementia that keeps their caregivers in the loop.</p><p class="ai"><b>AI:</b> Gemini’s live API watches and listens in real time to spot confusion, distress, or falls, then answers with speech and robot movements.</p></div>
+<div class="card"><img class="shot" src="img/wander.jpg" alt="Wander, a haptic navigation belt, with its iPhone app giving walking directions"><span class="chip g">UC Berkeley AI Hackathon 2026</span><h3>Wander</h3><p>A haptic belt that guides blind and low-vision walkers with taps.</p><p class="ai"><b>AI:</b> On-device YOLO spots people and obstacles, a voice agent takes spoken destinations, and Claude describes the scene and reads signs.</p></div>
+<div class="card"><div class="shot ph"><svg viewBox="0 0 120 120"><ellipse cx="60" cy="70" rx="34" ry="42" fill="#3F5A2A"/><ellipse cx="60" cy="78" rx="22" ry="30" fill="#FFFEFB"/><circle cx="50" cy="48" r="5" fill="#FFFEFB"/><circle cx="70" cy="48" r="5" fill="#FFFEFB"/><circle cx="50" cy="48" r="2.4" fill="#3F5A2A"/><circle cx="70" cy="48" r="2.4" fill="#3F5A2A"/><path d="M53 58 L67 58 L60 66 Z" fill="#A8487A"/><path d="M27 66 q-12 14 -4 30" stroke="#3F5A2A" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M93 66 q12 14 4 30" stroke="#3F5A2A" stroke-width="8" fill="none" stroke-linecap="round"/></svg></div><span class="chip g">Cal Hacks 13.0</span><h3>Gus</h3><p>A robot penguin that beats ticket scalpers: one face, one face-value seat.</p><p class="ai"><b>AI:</b> Claude picks shows for your friend group, and face recognition makes sure each seat goes to one real person.</p></div>
 </div>
 </section>
 
