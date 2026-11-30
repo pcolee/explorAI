@@ -15,6 +15,7 @@ Remove a line once it is answered and note the answer in that day's entry.
 **Changed:**
 - `events/README.md` (`29973bd`): new `events/` folder for non-meeting events, one subfolder per event named `YYYY-MM-DD-short-name`; repeats the public-repo rule.
 - `CLAUDE.md` (`29973bd`): one Layout line pointing to `events/`.
+- `events/2026-11-30-cyber-open-house/README.md`: first event folder (date, place, registration link decoded from the flyer, volunteer instructions, pointer to the Meeting 8 Shares slide).
 
 **Decided:** Cole asked for the folder; no event subfolders yet.
 
