@@ -10,6 +10,16 @@ Remove a line once it is answered and note the answer in that day's entry.
 - Sam's Fall 2026 plan ([rcc-explorai](https://github.com/Sam-T-G/rcc-explorai), session cards in `semesters/2026-fall/sessions/`) has each meeting start with a written prediction and end with one sentence for `rules.md`. Should decks in this repo include those steps?
 
 <!-- newest entry below: add "## YYYY-MM-DD · Name (via Claude Code)" here and end it with a blank line -->
+## 2026-11-30 · Cole (via Claude Code)
+
+**Changed:**
+- `events/README.md` (`29973bd`): new `events/` folder for non-meeting events, one subfolder per event named `YYYY-MM-DD-short-name`; repeats the public-repo rule.
+- `CLAUDE.md` (`29973bd`): one Layout line pointing to `events/`.
+
+**Decided:** Cole asked for the folder; no event subfolders yet.
+
+**Next:** Optionally move the untracked Cybersecurity Open House flyer (`meetings/meeting-8/cyber open house 11-30-2026.png`) into `events/2026-11-30-cyber-open-house/`; Cole to say.
+
 ## 2026-11-18 · Cole (via Claude Code)
 
 **Changed:**
