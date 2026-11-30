@@ -126,14 +126,14 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .next3 .card p{font-size:28px}
 .next3 .card:nth-child(2){animation-delay:.08s}.next3 .card:nth-child(3){animation-delay:.16s}
 /* join */
-/* join: text, then the QRs, then the mascot waving at the far right */
-#join .wrap{display:flex;align-items:center;gap:40px;flex:1}
+/* join: the mascot at the far left waving toward the headline, the QRs stacked on the right */
+#join .wrap{display:flex;align-items:center;gap:48px;flex:1}
 #join .left{flex:1;min-width:0;display:flex;flex-direction:column;gap:26px}
-#join .qr img{width:230px;height:230px}
-#join .mascot{height:330px;width:auto;flex:none;animation:pop .6s cubic-bezier(.34,1.56,.64,1) .5s backwards}
+#join .mascot{height:380px;width:auto;flex:none;animation:pop .6s cubic-bezier(.34,1.56,.64,1) .2s backwards}
+#join .plans .frost{width:747px}
 #join .plans{display:flex;flex-direction:column;gap:14px;align-self:start}
 #join .plans .frost{padding-right:56px}
-#join .qrs{display:flex;gap:28px}
+#join .qrs{display:flex;flex-direction:column;gap:24px}
 /* Motion from Meetings 4 to 8: things settle in softly, in reading order, and replay each time a slide shows. */
 [data-build-in]:not(.pending){animation:softIn .55s cubic-bezier(.2,.8,.2,1) backwards}
 .w{display:inline-block;animation:wordIn .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--o,.08s) + var(--w,0) * 38ms)}
@@ -239,18 +239,16 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 
 <section id="join" class="grad">
 <div class="wrap">
+<img class="mascot" src="img/mascot.png" alt="ExplorAI mascot waving toward the headline">
 <div class="left">
 <p class="eyebrow">Join us</p>
 <h1 class="title" style="font-size:112px">Come explore with us.</h1>
-<div class="plans">
-<div class="frost"><p class="eyebrow">Wednesdays · 2–3 PM · SOC Room, BLCIS A-204</p><p class="t">Drop in. Open to all experience levels.</p></div>
-<div class="frost"><p class="eyebrow">After Thanksgiving break</p><p class="t">End-of-Semester Social</p></div></div>
+<div class="plans"><div class="frost"><p class="eyebrow">After Thanksgiving break</p><p class="t">End-of-Semester Social</p></div></div>
 </div>
 <div class="qrs">
 <div class="qr"><img src="data:image/png;base64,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" alt="QR code: Instagram @explorai.rcc"><p>@explorai.rcc</p></div>
 <div class="qr"><img src="data:image/png;base64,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" alt="QR code: Discord server"><p>Discord</p></div>
 </div>
-<img class="mascot" src="img/mascot.png" alt="ExplorAI mascot waving">
 </div>
 </section>
 
