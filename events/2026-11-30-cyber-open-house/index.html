@@ -126,14 +126,15 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .next3 .card p{font-size:28px}
 .next3 .card:nth-child(2){animation-delay:.08s}.next3 .card:nth-child(3){animation-delay:.16s}
 /* join */
-/* join: the mascot at the far left waving toward the headline, the QRs stacked on the right */
+/* join: like the meetings' thanks slides (text left, QRs side by side right), with the mascot waving toward the headline */
 #join .wrap{display:flex;align-items:center;gap:48px;flex:1}
 #join .left{flex:1;min-width:0;display:flex;flex-direction:column;gap:26px}
-#join .mascot{height:380px;width:auto;flex:none;animation:pop .6s cubic-bezier(.34,1.56,.64,1) .2s backwards}
-#join .plans .frost{width:747px}
+#join .left .title{font-size:104px}
+#join .mascot{height:340px;width:auto;flex:none;animation:pop .6s cubic-bezier(.34,1.56,.64,1) .2s backwards}
+#join .qr img{width:240px;height:240px}
 #join .plans{display:flex;flex-direction:column;gap:14px;align-self:start}
 #join .plans .frost{padding-right:56px}
-#join .qrs{display:flex;flex-direction:column;gap:24px}
+#join .qrs{display:flex;gap:24px}
 /* Motion from Meetings 4 to 8: things settle in softly, in reading order, and replay each time a slide shows. */
 [data-build-in]:not(.pending){animation:softIn .55s cubic-bezier(.2,.8,.2,1) backwards}
 .w{display:inline-block;animation:wordIn .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--o,.08s) + var(--w,0) * 38ms)}
@@ -242,7 +243,7 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 <img class="mascot" src="img/mascot.png" alt="ExplorAI mascot waving toward the headline">
 <div class="left">
 <p class="eyebrow">Join us</p>
-<h1 class="title" style="font-size:112px">Come explore with us.</h1>
+<h1 class="title">Come explore with us.</h1>
 <div class="plans"><div class="frost"><p class="eyebrow">After Thanksgiving break</p><p class="t">End-of-Semester Social</p></div></div>
 </div>
 <div class="qrs">
