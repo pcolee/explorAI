@@ -84,15 +84,20 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .rows h3{font-size:38px}
 .rows .card p{font-size:26px}
 /* past semesters: the conference, then two member projects with a photo of their screen */
-.past{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.past .card{gap:12px;padding:24px 28px 30px}
-.past .shot{width:100%;height:300px;object-fit:cover;border-radius:18px;margin-bottom:8px}
+/* the conference photo is portrait and shown whole, so it gets the left half; the two projects stack on the right */
+.past{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:610px;gap:32px}
+.past .card{flex-direction:row;align-items:center;gap:28px;padding:24px}
+.past .card>div{display:flex;flex-direction:column;gap:12px;min-width:0}
 .past h3{font-size:38px}
 .past .card p{font-size:26px}
-.past .card.pink{background:var(--pinkwash)}
-.past .card.pink .shot{object-position:50% 20%}
-.past .card.pink .chip{background:var(--card)}
-.past .card:nth-child(2){animation-delay:.08s}.past .card:nth-child(3){animation-delay:.16s}
+.past .aiu{background:var(--pinkwash);align-items:stretch}
+.past .aiu img{width:420px;height:560px;border-radius:18px;flex:none}
+.past .aiu>div{justify-content:center}
+.past .aiu .chip{background:var(--card)}
+.stack{display:flex;flex-direction:column;gap:32px;min-height:0}
+.stack .card{flex:1}
+.past .shot{width:300px;height:190px;object-fit:cover;border-radius:18px;flex:none}
+.stack .card:nth-child(1){animation-delay:.08s}.stack .card:nth-child(2){animation-delay:.16s}
 /* join */
 #join .wrap{display:flex;align-items:center;gap:72px;flex:1}
 #join .left{flex:1;display:flex;flex-direction:column;gap:26px}
@@ -176,9 +181,11 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 <section id="projects" class="cozy">
 <div class="head"><p class="eyebrow">Past semesters</p><h2>Beyond our weekly meetings.</h2><p class="lead ink">We build projects, go to conventions, host guest speakers, and get real results with AI tools.</p></div>
 <div class="past">
-<div class="card pink"><img class="shot" src="img/ai-university.jpg" alt="Two ExplorAI officers presenting at IEDRC AI University"><span class="chip">Mar 2, 2026 · Convention</span><h3>IEDRC AI University</h3><p>Our officers taught professors and instructors how to use AI as a study assistant for their lessons and students.</p></div>
-<div class="card"><img class="shot" src="img/study-app.jpg" alt="Cheeky AI features: flashcards, practice exams, audio-to-notes"><span class="chip g">Member project</span><h3>Cheeky AI</h3><p>A sassy chatbot study assistant: flashcards, practice exams, and audio-to-notes from your files.</p></div>
-<div class="card"><img class="shot" src="img/medassistai.jpg" alt="MedAssist.ai group project title slide"><span class="chip g">Member project</span><h3>MedAssist.ai</h3><p>A healthcare chatbot that can prescribe medicine, with a working healthcare dashboard.</p></div>
+<div class="card pink aiu"><img src="img/ai-university.jpg" alt="Two ExplorAI officers presenting ExplorAI at IEDRC AI University"><div><span class="chip">Mar 2, 2026</span><h3>IEDRC AI University</h3><p>Our officers taught professors and instructors how to use AI as an educational supplement for their lessons and students.</p></div></div>
+<div class="stack">
+<div class="card"><img class="shot" src="img/study-app.jpg" alt="Cheeky AI features: flashcards, practice exams, audio-to-notes"><div><span class="chip g">Member project</span><h3>Cheeky AI</h3><p>A sassy chatbot study assistant: flashcards, practice exams, and audio-to-notes from your files.</p></div></div>
+<div class="card"><img class="shot" src="img/medassistai.jpg" alt="MedAssist.ai group project title slide"><div><span class="chip g">Member project</span><h3>MedAssist.ai</h3><p>A healthcare chatbot that can prescribe medicine, with a working healthcare dashboard.</p></div></div>
+</div>
 </div>
 </section>
 
