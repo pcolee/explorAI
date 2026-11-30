@@ -98,6 +98,15 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .stack .card{flex:1}
 .past .shot{width:300px;height:190px;object-fit:cover;border-radius:18px;flex:none}
 .stack .card:nth-child(1){animation-delay:.08s}.stack .card:nth-child(2){animation-delay:.16s}
+/* spring: three plans across */
+#stage>section#spring{justify-content:center;gap:56px}
+.next3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.next3 .card{gap:18px;padding:40px 40px 44px}
+.next3 .card.pink{background:var(--pinkwash)}
+.next3 .card.pink .ic{background:var(--card)}
+.next3 h3{font-size:42px}
+.next3 .card p{font-size:28px}
+.next3 .card:nth-child(2){animation-delay:.08s}.next3 .card:nth-child(3){animation-delay:.16s}
 /* join */
 #join .wrap{display:flex;align-items:center;gap:72px;flex:1}
 #join .left{flex:1;display:flex;flex-direction:column;gap:26px}
@@ -189,16 +198,23 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 </div>
 </section>
 
+<section id="spring" class="cozy alt">
+<div class="head"><p class="eyebrow">Spring 2027</p><h2>Where we’re headed next.</h2></div>
+<div class="next3">
+<div class="card"><svg class="ic" viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20a6 6 0 0 1 12 0M10 20a6 6 0 0 1 12 0"/></svg><h3>Collabs with other campuses</h3><p>More events with AI clubs at other schools, like UCR’s AI Student Collective (AISC).</p></div>
+<div class="card pink"><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg><h3>Guest speakers</h3><p>Industry professionals on their careers and how they use AI in their work.</p></div>
+<div class="card"><svg class="ic" viewBox="0 0 24 24"><path d="M2 6h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 6h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg><h3>Keep learning AI</h3><p>Hands-on meetings like this semester’s: learn how AI works, then build with it.</p></div>
+</div>
+</section>
+
 <section id="join" class="grad">
 <div class="wrap">
 <div class="left">
-<p class="eyebrow">What’s next</p>
+<p class="eyebrow">Join us</p>
 <h1 class="title" style="font-size:112px">Come explore with us.</h1>
 <div class="plans">
 <div class="frost"><p class="eyebrow">Wednesdays · 2–3 PM · SOC Room, BLCIS A-204</p><p class="t">Drop in. Open to all experience levels.</p></div>
-<div class="frost"><p class="eyebrow">After Thanksgiving break</p><p class="t">End-of-semester social</p></div>
-<div class="frost todo-box"><p class="eyebrow">Spring 2027</p><p class="t todo">Plans to fill</p></div>
-</div>
+<div class="frost"><p class="eyebrow">After Thanksgiving break</p><p class="t">End-of-semester social</p></div></div>
 </div>
 <div class="qrs">
 <div class="qr"><img src="data:image/png;base64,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" alt="QR code: Instagram @explorai.rcc"><p>@explorai.rcc</p></div>
