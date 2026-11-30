@@ -19,7 +19,7 @@ Last updated: 2026-11-30 by Cole.
 
 ## Standing facts
 
-- Meetings: Wednesdays 2:00 to 3:00 pm, CIS A-204 (from the decks; not yet confirmed as standing for the term).
+- Meetings: Wednesdays 2:00 to 3:00 pm, SOC Room, BLCIS A-204 (Cole, 2026-11-30; older decks say "CIS A-204"). Whether it stays the same for Spring 2027 is not confirmed.
 - Live site: `https://pcolee.github.io/explorAI/meetings/meeting-N/`. Every push to `main` publishes.
 - Instagram: `@explorai.rcc`. Discord: `https://discord.gg/NGS8BuwnF` (set 2026-11-17 for Meeting 8; expires 2026-12-18 04:29 UTC, the evening of 2026-12-17 Pacific; the old `wymCa4EPj` dies 2026-11-20). Sign-in form and board application links are listed in the 2026-10-05 log entry.
 - **Reminder, every 2 meetings: replace the Discord invite (it expires).** Last changed 2026-11-17 for Meeting 8 (`NGS8BuwnF`, 30-day invite, expires 2026-12-18). Check it before the last meeting of the semester. Update the link on the sign-in/thanks QR and the build sheet, then `docs/meeting-routine.md` and this file. Tell Cole at the start of that meeting's deck work. At the start of every deck, check the invite's real expiry (`curl -s "https://discord.com/api/v9/invites/<code>"`, field `expires_at`) and flag it if it expires within about 2 weeks. Each time the invite is replaced, update the expiry date here and in `docs/meeting-routine.md`.
