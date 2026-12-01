@@ -72,6 +72,25 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 .cmp thead th:nth-child(3){color:var(--accent);background:var(--pinkwash)}
 .cmp tbody th{width:330px;font-size:24px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ink)}
 .cmp td{color:var(--ink)}
+/* AI segment, part 2: the same 4 jobs on a time line, done in a chat, by one agent, and by many agents */
+#stage>section#swarm{gap:28px}
+#swarm .lead{color:var(--ink)}
+.lanes{display:flex;flex-direction:column;gap:20px}
+.lane{flex-direction:row!important;align-items:center;gap:32px!important;padding:22px 32px!important}
+.lane .who{width:380px;flex:none;display:flex;flex-direction:column;gap:6px}
+.lane h3{font-size:38px}
+.lane .who p{font-size:22px;line-height:1.35;color:var(--body);text-wrap:balance}
+.lane:nth-child(2){animation-delay:.08s}.lane:nth-child(3){animation-delay:.16s}
+.track{display:flex;align-items:center;gap:4px;flex:1}
+.b{height:60px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;flex:none;transform-origin:left;animation:grow .5s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(.5s + var(--k,0) * 70ms)}
+.b.ai{background:var(--green);color:var(--ink)}
+.b.you{background:var(--pink);color:var(--accent)}
+.par{display:flex;flex-direction:column;gap:6px;flex:none}
+.par .b{height:38px;font-size:20px}
+.key{display:flex;align-items:center;gap:36px;font-size:22px;font-weight:700;color:var(--ink);padding-left:444px}
+.key i{display:inline-block;width:28px;height:22px;border-radius:6px;margin-right:10px;vertical-align:-4px}
+.key .t{margin-left:auto;letter-spacing:2px;text-transform:uppercase;color:var(--body)}
+@keyframes grow{from{opacity:0;scale:0 1}}
 /* this semester: eight cards, four across */
 .tl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .tl .card{gap:10px;padding:26px 30px}
@@ -184,6 +203,20 @@ h3{font-family:var(--display);font-size:40px;font-weight:600;line-height:1.2;col
 <tr><th>An example</th><td>Paste an error into ChatGPT, ask what it means, and fix the code by hand</td><td>“The login test fails, fix it.” Claude Code edits the file and reruns the test until it passes. The engineer reads the change.</td></tr>
 </tbody>
 </table>
+</section>
+
+<section id="swarm" class="cozy">
+<div class="head"><p class="eyebrow">How people use AI</p><h2>One chat vs. one agent vs. many agents</h2></div>
+<p class="lead">The same 4 jobs: fix a bug, write a test for it, scan the code for security holes, and update the docs.</p>
+<div class="lanes">
+<div class="card lane"><div class="who"><h3>One chat</h3><p>You copy, run, and paste back every step.</p></div>
+<div class="track"><span class="b ai" style="width:100px;--k:0">Bug</span><span class="b you" style="width:180px;--k:1">you</span><span class="b ai" style="width:100px;--k:2">Test</span><span class="b you" style="width:180px;--k:3">you</span><span class="b ai" style="width:100px;--k:4">Scan</span><span class="b you" style="width:180px;--k:5">you</span><span class="b ai" style="width:100px;--k:6">Docs</span><span class="b you" style="width:180px;--k:7">you</span></div></div>
+<div class="card lane"><div class="who"><h3>One agent</h3><p>It runs and checks its own work, one job at a time.</p></div>
+<div class="track"><span class="b you" style="width:76px;--k:0">you</span><span class="b ai" style="width:170px;--k:1">Bug</span><span class="b ai" style="width:170px;--k:2">Test</span><span class="b ai" style="width:170px;--k:3">Scan</span><span class="b ai" style="width:170px;--k:4">Docs</span><span class="b you" style="width:110px;--k:5">review</span></div></div>
+<div class="card lane pink"><div class="who"><h3>Many agents</h3><p>A lead agent hands each job to its own agent. They all run at once.</p></div>
+<div class="track"><span class="b you" style="width:76px;height:170px;--k:0">you</span><span class="b ai" style="width:80px;height:170px;--k:1">lead</span><div class="par"><span class="b ai" style="width:200px;--k:2">Bug</span><span class="b ai" style="width:200px;--k:2">Test</span><span class="b ai" style="width:200px;--k:2">Scan</span><span class="b ai" style="width:200px;--k:2">Docs</span></div><span class="b you" style="width:110px;height:170px;--k:3">review</span></div></div>
+</div>
+<p class="key"><span><i style="background:var(--green)"></i>AI working</span><span><i style="background:var(--pink)"></i>You working</span><span class="t">Time →</span></p>
 </section>
 
 <section id="semester" class="cozy">
