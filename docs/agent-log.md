@@ -15,9 +15,11 @@ Remove a line once it is answered and note the answer in that day's entry.
 **Changed:**
 - `events/cyber-openhouse/index.html`, `notes.html` (`e0ad376`): slide 3's table filled (Tools, What they do, An example: browser chat apps where you do the work yourself vs. agents like Claude Code and Codex that open files, run code, and recheck until done, with the engineer reading the change) and n3 say lines (about 1 minute, defines "agent" once, ends on the engineer limiting what the agent can touch). Cole's headline, row labels, bridge, and timing unchanged.
 
-**Issues:** none. Checked in Chrome at 1920x1080 (inside the 96px margins).
+- `events/cyber-openhouse/index.html`, `notes.html` (`8e4e365`): new slide 4 `#swarm`, "One chat vs. one agent vs. many agents": the same 4 jobs (bug, test, security scan, docs) as a time line, green = AI working, pink = you working; the chat row is mostly pink, one agent runs the jobs back to back, many agents run all four at once and finish first. n4 added (45 s, ends on the engineer reviewing every change and limiting what each agent can touch); n3 trimmed to 30 s with a new bridge; Cole's bridge "Here's what that looks like at our club." moved to n4 unchanged. Cole's cards renumbered n5-n10 and their start times moved 15 s later; legend now says 0:00 to 5:15; N = 10.
 
-**Next:** Cole reviews slide 3 and n3 before 6 PM.
+**Issues:** the talk now runs about 5:15. If it has to stay at 5:00, Cole decides where to cut (n3 or n4 can shrink).
+
+**Next:** Cole reviews slides 3 and 4 and n3/n4 before 6 PM.
 
 ## 2026-11-30 · Cole (via Claude Code)
 
