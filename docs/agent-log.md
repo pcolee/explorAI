@@ -10,6 +10,15 @@ Remove a line once it is answered and note the answer in that day's entry.
 - Sam's Fall 2026 plan ([rcc-explorai](https://github.com/Sam-T-G/rcc-explorai), session cards in `semesters/2026-fall/sessions/`) has each meeting start with a written prediction and end with one sentence for `rules.md`. Should decks in this repo include those steps?
 
 <!-- newest entry below: add "## YYYY-MM-DD · Name (via Claude Code)" here and end it with a blank line -->
+## 2026-11-30 · Sam (via Claude Code)
+
+**Changed:**
+- `events/cyber-openhouse/index.html`, `notes.html` (`e0ad376`): slide 3's table filled (Tools, What they do, An example: browser chat apps where you do the work yourself vs. agents like Claude Code and Codex that open files, run code, and recheck until done, with the engineer reading the change) and n3 say lines (about 1 minute, defines "agent" once, ends on the engineer limiting what the agent can touch). Cole's headline, row labels, bridge, and timing unchanged.
+
+**Issues:** none. Checked in Chrome at 1920x1080 (inside the 96px margins).
+
+**Next:** Cole reviews slide 3 and n3 before 6 PM.
+
 ## 2026-11-30 · Cole (via Claude Code)
 
 **Changed:**
