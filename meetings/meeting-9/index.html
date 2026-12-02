@@ -58,9 +58,22 @@ h3{font-family:var(--display);font-size:44px;font-weight:600;line-height:1.2;col
 .ic{width:84px;height:84px;padding:16px;border-radius:22px;background:var(--pinkwash);fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 /* shared bits */
 .head{display:flex;flex-direction:column;gap:16px}
-/* shares: one item, headline and a few lines */
-#stage>section#shares{justify-content:center;gap:40px}
-.ph{border:3px dashed rgba(168,72,122,.55);border-radius:28px;padding:36px 44px;font-size:32px;line-height:1.45;color:var(--accent);background:rgba(251,230,239,.55);max-width:1200px}
+/* shares: the Nvidia story on the left, why chips matter on the right, the ethics question as a pill that pops up last */
+#stage>section#shares{padding:96px 128px;gap:28px}
+.sh2{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
+.tl3{display:flex;flex-direction:column;gap:16px}
+.tl3 .card{flex-direction:row;align-items:center;gap:28px;padding:22px 32px}
+.tl3 .when{flex:none;width:150px;font:600 34px/1.1 var(--display);color:var(--accent)}
+.tl3 .card p{font-size:26px;line-height:1.35;color:var(--ink)}
+.tl3 .card p b{color:var(--ink)}
+.why{gap:14px;padding:30px 36px}
+.why h3{font-size:38px}
+.why ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:12px}
+.why li{font-size:26px;line-height:1.38;color:var(--ink)}
+.why li::marker{color:var(--accent)}
+.src{font-size:20px;color:var(--body);opacity:.8}
+.qpill{margin-top:auto;align-self:center;text-align:center;font:600 34px/1.3 var(--display);color:#fff;background:var(--accent);border-radius:999px;padding:18px 56px;box-shadow:0 22px 44px -22px rgba(168,72,122,.7);text-wrap:balance}
+.qpill i{font:700 20px var(--sans);font-style:normal;letter-spacing:3px;text-transform:uppercase;opacity:.85;display:block;margin-bottom:4px}
 /* spring: three plans across, from the open house deck */
 /* suggest: prompts on the left, the form QR on the right */
 #stage>section#suggest{display:grid;grid-template-columns:1fr 520px;grid-template-rows:auto 1fr;column-gap:80px;row-gap:44px;padding:96px 128px}
@@ -137,8 +150,20 @@ h3{font-family:var(--display);font-size:44px;font-weight:600;line-height:1.2;col
 </section>
 
 <section id="shares" class="cozy">
-<div class="head"><p class="eyebrow">explorAI Shares</p><h2>One thing worth sharing</h2></div>
-<p class="ph">To fill: what is today’s Shares item? A headline, two or three lines on why it matters to us, and a QR if there is a link.</p>
+<div class="head"><p class="eyebrow">explorAI Shares</p><h2>Nvidia’s CEO resigned, then returned.</h2></div>
+<div class="sh2">
+<div class="tl3">
+<div class="card"><span class="when">Nov 12</span><p><b>Jensen Huang steps down</b> after reports of an affair with a woman U.S. officials suspected of spying for China. Spying is not proven, and Huang says he never shared sensitive information.</p></div>
+<div class="card pink"><span class="when">Nov 23</span><p><b>The board brings him back.</b> It says input from the U.S. government makes it confident his return is no security risk.</p></div>
+<div class="card"><span class="when">Dec 3</span><p><b>Public Senate hearing, tomorrow.</b> Senators question him in public.</p></div>
+</div>
+<div class="card why"><h3>Why chips are a security issue</h3><ul>
+<li>The most advanced AI chips train and run the best AI models.</li>
+<li>The U.S. limits which of them can be sold to China, so every sale is also a security decision.</li>
+<li>Officials are investigating whether chips reached China through a reseller, and both parties now want tougher export controls.</li></ul></div>
+</div>
+<p class="src">Sources: Nvidia’s SEC filing (Nov 23), France 24 (Dec 2). Parts of this story are still allegations.</p>
+<p class="qpill" data-build-in="1" data-say="ethics question"><i>Think about it</i>AI chips can power medicine and weapons alike. Who should decide who gets to buy them: companies or governments?</p>
 </section>
 
 <section id="spring" class="cozy alt">
