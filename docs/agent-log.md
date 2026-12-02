@@ -382,8 +382,9 @@ Remove a line once it is answered and note the answer in that day's entry.
 
 **Changed:**
 - `meetings/meeting-9/index.html`, `notes.html` (`a7be4f6`, local, not pushed): the End-of-Semester Social deck on Meeting 8's engine and look. 7 slides, 7 notes (key `m9-cur`, N = 7): cover, sign-in, Shares, Spring 2027 plans (copied unchanged from the open house deck), suggestions form slide, open spotlight (2:00 timer), thanks with sign-in, Instagram, and Discord QRs. No Spring date is stated. Rendered all 7 slides in headless Chrome; `check.sh` ok.
+- Shares (slide 3, n3; `2c2c0b4`), from Cole: the Nvidia CEO story. Resigned Nov 12, reinstated Nov 23 (board cites U.S. government input), public Senate hearing Dec 3, and why AI chips are a national security issue, with one press that pops up a pink ethics-question pill (who should decide who buys AI chips: companies or governments). Facts read 2026-12-02 from Nvidia's 8-K (Nov 23) and France 24 (Dec 2); the spying is marked not proven, and single-source claims (a second affair, the ballroom donation, whether Huang admitted diversion) were left out. Pill ends 96px from the bottom. The story is live, so re-check it the morning of the meeting.
 
-**Issues:** the Chrome extension was not connected, so no real key-press walk or notes check yet. Slide 3 / n3 (Shares item) and slide 5's QR (suggestions form link) are placeholders until Cole supplies them; held back from `main` for that reason. Discord invite `NGS8BuwnF` expires 2026-12-18.
+**Issues:** the Chrome extension was not connected, so no real key-press walk or notes check yet. Slide 5's QR (suggestions form link) is a placeholder until Cole supplies it; held back from `main` for that reason. Discord invite `NGS8BuwnF` expires 2026-12-18.
 
-**Next:** Cole sends the Shares item and form link; generate and decode the QR, walk the deck, push, handoff.
+**Next:** Cole sends the form link; generate and decode the QR, walk the deck, push, handoff.
 
