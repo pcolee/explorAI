@@ -389,6 +389,8 @@ Remove a line once it is answered and note the answer in that day's entry.
 
 - n3 now carries reference notes for questions (Cole): why selling chips to China is called dangerous and the counterarguments, and who said what (8-K, MSS contact, Meeks vs. Huang on diversion, claims left off the slide). `meetings/meeting-9/notes.html`.
 
+- Open spotlight (slide 6, n6) is now 5 minutes each, timer 5:00 (Cole).
+
 **Issues:** the Chrome extension was not connected, so no real key-press walk or notes check yet. Held back from `main` until Cole supplied the suggestions form link, then pushed. Discord invite `NGS8BuwnF` expires 2026-12-18.
 
 **Next:** Cole checks the deck; Discord invite `NGS8BuwnF` needs replacing before Spring (a longer invite `YtP8H4Egp`, expires 2027-01-01, exists but is not used).
