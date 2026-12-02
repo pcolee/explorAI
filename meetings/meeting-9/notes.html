@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="data:,"><title>ExplorAI Meeting 9 Notes</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#FFFBF5;--card:#FFFEFB;--line:#DCE6C0;--fg:#3A4433;--ink:#3F5A2A;--accent:#A8487A;--wash:#EEF4DA;--pinkwash:#FBE6EF;
+color-scheme:light;--display:'Fraunces',Georgia,serif;--body:'DM Sans',Arial,sans-serif}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:18px;line-height:1.55}
+.wrap{max-width:680px;margin:0 auto;padding-inline:16px;padding-block:20px 120px}
+.top{display:flex;flex-direction:column;gap:6px;padding-block:8px 12px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.15;color:var(--ink);margin:0;text-wrap:balance}
+.chips{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding-block:10px;border-bottom:1px solid var(--line);scrollbar-width:none}
+.chips a{flex:none;font-size:14px;font-weight:500;color:var(--ink);background:var(--wash);border-radius:999px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+.list{display:flex;flex-direction:column;gap:14px;padding-top:16px}
+.sect{font-family:var(--display);font-weight:500;font-size:21px;color:var(--accent);margin:18px 0 0;scroll-margin-top:64px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;scroll-margin-top:64px;transition:border-color .2s,box-shadow .2s}
+.note header{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.num{font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;color:var(--accent);min-width:1.8em}
+.note h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.25;color:var(--ink);margin:0;min-width:0}
+.note p{margin:8px 0 0}
+.note.current{border-color:var(--accent);box-shadow:0 0 0 3px var(--pinkwash)}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;z-index:3}
+.bar button{flex:1;font:700 17px var(--body);padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.bar button.next{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible,.chips a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pos{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);min-width:64px;text-align:center}
+.note p.say{margin:10px 0 0;font-size:18px;color:var(--fg);padding-left:12px;border-left:3px solid var(--line)}
+.note p.do{margin:10px 0 0;font-size:15px;line-height:1.45;color:var(--accent);display:flex;gap:8px}
+.note p.do span{flex:none;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--pinkwash);border-radius:6px;padding:3px 7px;align-self:flex-start;margin-top:1px}
+.legend{font-size:14px;color:var(--fg);margin:0}
+.note header .time{margin-left:auto;flex:none;font-variant-numeric:tabular-nums;font-size:14px;font-weight:700;color:var(--ink);background:var(--wash);border-radius:999px;padding:3px 10px}
+.note header h3{flex:1}
+html{color-scheme:light}body{margin:0}*{box-sizing:border-box}
+.note .bridge{margin:10px 0 0;padding:8px 12px;border-left:4px solid var(--accent);background:var(--pinkwash);border-radius:8px;font-weight:500;color:var(--ink)}
+.note .bridge::before{content:'Bridge';display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.note{transition:none}}
+</style></head><body>
+<div class="wrap">
+<div class="top"><span class="eyebrow">Speaker notes · Wed, Dec 2 · 2:00–3:00</span><h1>End-of-Semester Social</h1><p class="legend">The last meeting of the semester, a social: explorAI Shares, a look at the Spring 2027 plans, a Google Form for the room’s suggestions, then an open spotlight where anyone shares a project or something they’re proud of. Pink <b>Do</b> notes are things to do, not say. Say the <b>Bridge</b> line as you move to the next slide. On the laptop, S opens presenter view and M gives a phone remote.</p></div>
+<nav class="chips" aria-label="Jump to section"><a href="#s0">Welcome</a><a href="#sh">explorAI Shares</a><a href="#s1">Spring plans</a><a href="#s2">Spotlight</a><a href="#s3">Close</a></nav>
+<div class="list">
+<h2 class="sect" id="s0">Welcome</h2>
+<article class="note" id="n1" data-i="1"><header><span class="num">1</span><h3>End-of-Semester Social</h3><span class="time">2:00</span></header><p class="say">"Welcome to our last meeting of the semester! No building today. This one is a social: some news, what's coming next semester, your ideas, and then it's your turn to show off."</p><p class="do"><span>Do</span>No presses on this slide.</p><p class="bridge">"Scan in before we start."</p></article>
+<article class="note" id="n2" data-i="2"><header><span class="num">2</span><h3>Sign in</h3><span class="time">2:01</span></header><p class="say">"Scan to sign in, so we have one more count for the semester."</p><p class="do"><span>Do</span>No presses on this slide. Leave it up a minute so people can scan as they arrive. The sign-in QR comes back on the last slide.</p><p class="bridge">"First, one thing worth sharing."</p></article>
+<h2 class="sect" id="sh">explorAI Shares</h2>
+<article class="note" id="n3" data-i="3"><header><span class="num">3</span><h3>explorAI Shares</h3><span class="time">2:03</span></header><p class="do"><span>Do</span>To fill: today’s Shares item (headline, two or three lines, a QR if there is a link), then write the say lines here. About 3 minutes.</p><p class="bridge">"Now, here's where we're headed."</p></article>
+<h2 class="sect" id="s1">Spring plans</h2>
+<article class="note" id="n4" data-i="4"><header><span class="num">4</span><h3>Where we’re headed next</h3><span class="time">2:08</span></header><p class="say">"Here's what we're planning for Spring 2027. We want to keep working with AI clubs at other campuses, like UCR's AI Student Collective, AISC. We want to bring in guest speakers: industry professionals who can talk about their careers and how they use AI at work. And we'll keep learning AI the way we have this semester: hands-on, learn how it works, then build with it."</p><p class="do"><span>Do</span>No presses on this slide. About 1 minute. Same plans as the Cyber Open House deck (slide 9).</p><p class="bridge">"But none of this is set, and you decide."</p></article>
+<article class="note" id="n5" data-i="5"><header><span class="num">5</span><h3>What should we do next semester?</h3><span class="time">2:12</span></header><p class="say">"This is your club, so tell us what you want. What do you want to learn? What should we build or host? And what should we keep doing? Scan the code and fill out the form. It takes a minute, and you can do it right now."</p><p class="do"><span>Do</span>No presses on this slide. Give them about 3 minutes with phones out. Leave the QR up while people scan. Read a few ideas aloud if anyone wants to say theirs.</p><p class="bridge">"And now it's your turn to show us something."</p></article>
+<h2 class="sect" id="s2">Spotlight</h2>
+<article class="note" id="n6" data-i="6"><header><span class="num">6</span><h3>Show us what you’re proud of</h3><span class="time">2:17</span></header><p class="say">"This is an open spotlight. Anything you want to share: a project you built, something you made this semester, a hackathon, something you learned. Two minutes each. What is it, what are you proud of, and what would you do next with it?"</p><p class="do"><span>Do</span>No presses on this slide. Press T to start each person’s 2:00; after it hits 0:00, T starts it over for the next person. Have them open their project on the projector laptop, or hold up a phone. Clap for each one. About 35 minutes if people keep volunteering.</p><p class="bridge">"Thank you all for showing up this semester."</p></article>
+<h2 class="sect" id="s3">Close</h2>
+<article class="note" id="n7" data-i="7"><header><span class="num">7</span><h3>Thank you!</h3><span class="time">2:55</span></header><p class="say">"If you didn't sign in at the start, scan the code on the left before you go."</p><p class="say">"Thank you for a great semester, and good luck on finals! Follow us on Instagram and join the Discord with the pink QR codes, and we'll see you next semester."</p><p class="do"><span>Do</span>No presses on this slide. The sign-in QR is the same form as slide 2. Leave it up through open chat. The Discord QR is the invite discord.gg/NGS8BuwnF, which expires 2026-12-18, so replace it before Spring.</p></article>
+</div>
+</div>
+<div class="bar"><button id="prev" type="button">Back</button><span class="pos" id="pos">1 / 7</span><button id="next" class="next" type="button">Next slide</button></div>
+<script>
+(function(){var N=7,cur=1;try{cur=parseInt(localStorage.getItem('m9-cur'))||1}catch(e){}
+function go(i,scroll){cur=Math.max(1,Math.min(N,i));document.querySelectorAll('.note.current').forEach(function(n){n.classList.remove('current')});var el=document.getElementById('n'+cur);el.classList.add('current');document.getElementById('pos').textContent=cur+' / '+N;if(scroll)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});try{localStorage.setItem('m9-cur',cur)}catch(e){}}
+document.getElementById('next').onclick=function(){go(cur+1,true)};document.getElementById('prev').onclick=function(){go(cur-1,true)};
+document.querySelectorAll('.note').forEach(function(n){n.addEventListener('click',function(){go(+n.dataset.i,false)})});
+go(cur,cur>1);
+function lock(){try{navigator.wakeLock&&navigator.wakeLock.request('screen').catch(function(){})}catch(e){}}
+lock();document.addEventListener('visibilitychange',function(){if(!document.hidden)lock()});
+})();
+</script></body></html>
