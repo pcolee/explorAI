@@ -378,3 +378,12 @@ Remove a line once it is answered and note the answer in that day's entry.
 **QR targets in Meeting 2:** sign-in `https://forms.gle/AAN5yiHXcajJvhAe8`, LA Hacks `https://ai.lahacks.com/`, board application (slides 31 and 32) `https://forms.gle/d6vLSxUzxgZUN5Q69`, Instagram `https://www.instagram.com/explorai.rcc`.
 
 **Next:** Meeting 3 deck for 2026-10-07.
+## 2026-12-02 · Cole (via Claude Code)
+
+**Changed:**
+- `meetings/meeting-9/index.html`, `notes.html` (`a7be4f6`, local, not pushed): the End-of-Semester Social deck on Meeting 8's engine and look. 7 slides, 7 notes (key `m9-cur`, N = 7): cover, sign-in, Shares, Spring 2027 plans (copied unchanged from the open house deck), suggestions form slide, open spotlight (2:00 timer), thanks with sign-in, Instagram, and Discord QRs. No Spring date is stated. Rendered all 7 slides in headless Chrome; `check.sh` ok.
+
+**Issues:** the Chrome extension was not connected, so no real key-press walk or notes check yet. Slide 3 / n3 (Shares item) and slide 5's QR (suggestions form link) are placeholders until Cole supplies them; held back from `main` for that reason. Discord invite `NGS8BuwnF` expires 2026-12-18.
+
+**Next:** Cole sends the Shares item and form link; generate and decode the QR, walk the deck, push, handoff.
+
