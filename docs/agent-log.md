@@ -391,6 +391,8 @@ Remove a line once it is answered and note the answer in that day's entry.
 
 - Open spotlight (slide 6, n6) is now 5 minutes each, timer 5:00 (Cole).
 
+- Slide 3's pill question is now (Cole picked it): "Who should check that AI chips aren't ending up in the wrong hands: the company, the government, or someone independent?" n3 follows it.
+
 **Issues:** the Chrome extension was not connected, so no real key-press walk or notes check yet. Held back from `main` until Cole supplied the suggestions form link, then pushed. Discord invite `NGS8BuwnF` expires 2026-12-18.
 
 **Next:** Cole checks the deck; Discord invite `NGS8BuwnF` needs replacing before Spring (a longer invite `YtP8H4Egp`, expires 2027-01-01, exists but is not used).
